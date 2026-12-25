@@ -1,8 +1,6 @@
 module github.com/Amadeus-22/permwatch
 
-go 1.24
-
-toolchain go1.24.7
+go 1.26.0
 
 require (
 	github.com/prometheus/client_golang v1.22.0
@@ -17,6 +15,6 @@ require (
 	github.com/prometheus/client_model v0.6.1 // indirect
 	github.com/prometheus/common v0.62.0 // indirect
 	github.com/prometheus/procfs v0.15.1 // indirect
-	golang.org/x/sys v0.30.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.36.5 // indirect
 )
